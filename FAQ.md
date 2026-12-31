@@ -98,7 +98,7 @@ Edit `_sass/_themes.scss` and update `--global-theme-color`. Predefined color na
 
 Only one workflow: `.github/workflows/deploy.yml`
 
-It triggers on push to `main` and on manual dispatch. It builds the site and deploys to GitHub Pages.
+It triggers on push to `main` and on manual dispatch, and builds the site and deploys it to GitHub Pages. On pull requests it only builds, as a check.
 
 The upstream al-folio repo has many additional workflows (lint, accessibility, lighthouse, citation updates) that have been removed here.
 

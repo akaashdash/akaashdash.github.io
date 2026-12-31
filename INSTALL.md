@@ -49,13 +49,15 @@ The repo includes a `.devcontainer/` config. Opening in VS Code with the Dev Con
 Deployment is fully automated. Pushing to `main` triggers `.github/workflows/deploy.yml`, which:
 
 1. Checks out the repo
-2. Sets up Ruby 3.3.5 with bundler cache
+2. Sets up Ruby 3.3 (on a pinned Ubuntu 24.04 runner) with bundler cache
 3. Installs `imagemagick` and `jupyter` via apt
 4. Runs `bundle exec jekyll build` with `JEKYLL_ENV=production`
 5. Uploads the `_site/` artifact
 6. Deploys to GitHub Pages via the Pages artifact API
 
 **No `gh-pages` branch is used.** The Pages source in repository Settings should be set to "GitHub Actions" (not a branch). This is different from the upstream al-folio default.
+
+Pull requests run steps 1-5 as a check, without deploying.
 
 To manually trigger a deploy: Actions tab → "Deploy site" → "Run workflow".
 
