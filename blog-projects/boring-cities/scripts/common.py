@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE = (
-    ROOT.parent / "assets" / "boring-cities"
+    ROOT.parent.parent / "assets" / "boring-cities"
 )  # the explorer (app.js, data.json, ...), served by the blog
 
 
@@ -80,7 +80,7 @@ def city_activities(city_id):
     """One city's built rows (from the explorer's long-format activities.csv; run build.py first)."""
     path = SITE / "activities.csv"
     if not path.exists():
-        sys.exit("run `uv run boring-cities/scripts/build.py` first")
+        sys.exit("run `uv run blog-projects/boring-cities/scripts/build.py` first")
     return [
         {k: v for k, v in r.items() if k != "city"}
         for r in read(path)
