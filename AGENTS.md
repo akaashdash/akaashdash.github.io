@@ -31,7 +31,7 @@ docker compose up --build
 ## Critical facts
 
 - **Branch**: all changes on `main`. There is no `gh-pages` branch.
-- **Deploy**: push to `main` → GitHub Actions builds → deploys via Pages artifact API. Takes ~3 min.
+- **Deploy**: push to `main` → GitHub Actions builds → deploys via Pages artifact API. Takes ~3 min. Pull requests run the build only.
 - **Config reload**: `_config.yml` only reloads on Jekyll restart (Docker down/up). All other files hot-reload.
 - **`baseurl`**: must remain present as `baseurl:` (empty) — never delete this key.
 - **URL**: `https://akaashdash.github.io` — no trailing slash, no `baseurl`.
