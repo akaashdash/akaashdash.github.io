@@ -16,6 +16,27 @@ SITE = (
     ROOT.parent.parent / "assets" / "boring-cities"
 )  # the explorer (app.js, data.json, ...), served by the blog
 
+# The columns of one research row (data/research.csv has `city` and `batch` in front of them)
+COLUMNS = [
+    "id",
+    "activity",
+    "category",
+    "subcategory",
+    "seed_source",
+    "doable",
+    "how",
+    "venue",
+    "area",
+    "lat",
+    "lon",
+    "distance_tier",
+    "cost_tier",
+    "beginner_friendly",
+    "equipment",
+    "source_url",
+    "confidence",
+]
+
 
 def read(path):
     with open(path, newline="") as f:

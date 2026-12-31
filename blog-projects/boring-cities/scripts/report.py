@@ -115,10 +115,10 @@ def numbers(top_n):
         for c in cities
     }
     print(
-        f"Low-confidence share: {min(low.values()):.0f}% ({min(low, key=low.get)}) to {max(low.values()):.0f}% ({max(low, key=low.get)})"
+        f"Low-confidence share: {min(low.values()):.0f}% ({min(low, key=lambda n: low[n])}) to {max(low.values()):.0f}% ({max(low, key=lambda n: low[n])})"
     )
     print(
-        f"Rows passing the stricter check: {min(ver.values()):.0f}% ({min(ver, key=ver.get)}) to {max(ver.values()):.0f}% ({max(ver, key=ver.get)})"
+        f"Rows passing the stricter check: {min(ver.values()):.0f}% ({min(ver, key=lambda n: ver[n])}) to {max(ver.values()):.0f}% ({max(ver, key=lambda n: ver[n])})"
     )
     top = cities[:top_n]
     common = [u for u in d["universe"] if all(u["id"] in c["rows"] for c in top)]

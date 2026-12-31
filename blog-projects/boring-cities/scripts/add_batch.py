@@ -10,12 +10,7 @@ always tell which round a row came from. Then run build.py. A batch label can on
 import csv
 import sys
 
-from common import DATA, city_arg, table
-
-RESEARCH = (
-    "id activity category subcategory seed_source doable how venue area lat lon "
-    "distance_tier cost_tier beginner_friendly equipment source_url confidence"
-).split()
+from common import COLUMNS, DATA, city_arg, table
 
 
 def main():
@@ -27,7 +22,7 @@ def main():
     name, fields = (
         ("not_found", ["id", "note"])
         if "--not-found" in sys.argv
-        else ("research", RESEARCH)
+        else ("research", COLUMNS)
     )
     with open(path, newline="") as f:
         reader = csv.DictReader(f)

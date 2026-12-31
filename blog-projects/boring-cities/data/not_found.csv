@@ -1,6 +1,4 @@
 city,batch,id,note
-hong-kong,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-hong-kong,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 hong-kong,final-1,disc-golf,"searched ""Hong Kong disc golf course""; only conventional golf results"
 hong-kong,final-1,indoor-skydiving,"searched ""Hong Kong indoor skydiving wind tunnel""; only Macau GoAirborne and an SCMP speculation piece"
 hong-kong,final-1,clay-shooting,"searched ""Hong Kong clay target shooting range""; only police trap team at Jockey Club, indoor ranges"
@@ -21,9 +19,6 @@ hong-kong,final-3,mushroom-foraging,"searched ""Hong Kong wild mushroom foraging
 hong-kong,final-3,model-rocketry,"searched ""Hong Kong model rocket club launch amateur rocketry""; no HK club or launch event found"
 hong-kong,z1,genealogy,"searched ""Hong Kong genealogy family history society research""; only record-access guides and personal accounts, no active society found"
 hong-kong,z2,toy-collecting,"searched ""Hong Kong toy collectors fair Toys Collectors Hong Kong figure convention""; only the trade-only HKTDC Toys & Games Fair"
-tokyo,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
-tokyo,closeout,hawker-crawling,specific to Singapore/Southeast Asian hawker culture; not searched here
-tokyo,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
 tokyo,final-1,sup-yoga,"searched ""SUPヨガ 東京 体験""; only Saitama Tobu Super Pool one-off and Zushi/Makuhari options"
 tokyo,final-1,mountain-biking,"searched ""マウンテンバイク コース 東京""; only out-of-metro courses (Yamanashi/Izu); Veltra page 403"
 tokyo,final-1,cable-wakeboarding,"searched ""cable wakeboarding park Tokyo area""; only 2021 Odaiba World Cup announcement"
@@ -78,18 +73,13 @@ tokyo,z2,sign-language,"searched ""日本手話 教室 東京 初心者 手話�
 tokyo,z2,urban-foraging,"searched ""野草観察会 東京 食べられる野草 採集 講座""; only events outside Tokyo"
 tokyo,z2,genealogy,"searched ""家系図 ルーツ 先祖調べ 講座 東京 家系研究会 系譜""; only commercial family-tree services, no club or class"
 tokyo,z2,water-skiing,"searched ""ウォータースキー 東京近郊 体験 スクール 江戸川 荒川""; no water-ski school found near Tokyo"
-london,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-london,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 london,final-1,model-rocketry,"searched ""model rocketry club London UKRA""; UKRA club list shows no London-area club"
-london,final-1,hawker-crawling,tried Wikipedia Street Feast (404); no confirmed source
 london,final-2,onsen,"searched ""Japanese onsen style bathhouse London""; only a 2021 pop-up and a proposed bathhouse"
 london,final-2,hunting,"searched ""deer stalking day near London BASC beginners""; only BASC DSC1 qualification courses, no London-area stalking offer"
 london,final-2,control-line-aeromodelling,"searched ""control line model flying club London BMFA""; only radio-control clubs and a stale 2015 BMFA contact"
 london,final-3,dog-parks,"searched; only unreliable aggregator listings (some mislabeled), no usable operator or council page"
 london,z1,water-skiing,"searched ""water skiing wakeboarding cable park London lessons""; only cable wakeboarding at WakeUp Docklands, no water skiing school found"
 london,z1,sepak-takraw,"searched ""sepak takraw London club""; only a 2016 north London session mention and clubs elsewhere"
-new-york,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-new-york,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 new-york,final-1,freediving,"searched ""freediving course New York pool""; only generic PADI/SSI pages, no NYC operator"
 new-york,final-1,windsurfing,"searched ""windsurfing lessons New York City""; no dedicated school, only forum mentions of Plumb Beach and Breezy Point"
 new-york,final-1,clay-shooting,"searched ""clay target shooting trap skeet range near New York City""; only upstate ranges"
@@ -98,8 +88,6 @@ new-york,final-1,wakeboarding,"same search; only boat-based NYC Waterski Wakeboa
 new-york,final-1,cable-skiing,same search; no cable ski park near NYC
 new-york,final-1,water-skiing,same search; only NYC Waterski Wakeboard School in Peekskill (outside 30 km radius)
 new-york,final-1,orienteering,"searched meetup ""orienteering"" New York and nyc-orienteering.org; no club found"
-new-york,final-1,fishing-pond,fetched NYC Parks fishing page (empty); no paid fishing pond found
-new-york,final-1,birds-of-prey-watching,fetched NYC Audubon / NYC Bird Alliance hawk watch pages; 404 or unreachable
 new-york,final-2,sepak-takraw,"searched ""sepak takraw New York City club play""; only national/foreign clubs, no NYC club"
 new-york,final-2,paragliding,"searched ""paragliding lessons near New York City""; only low-quality SEO pages, Hudson Valley schools unnamed"
 new-york,final-2,hot-air-ballooning,"searched ""hot air balloon ride near New York City New Jersey""; operators only in Hunterdon/Warren NJ or Hudson Valley, 60-100 km out"
@@ -110,8 +98,6 @@ new-york,final-3,surf-simulator,"searched ""FlowRider surf simulator London OR N
 new-york,r1,tattooing,"searched ""tattoo apprenticeship OR tattoo art class learn to tattoo New York City""; only the NYC health department infection-control licence course, henna classes and an online-only collective, no in-person tattoo training named"
 new-york,z2,model-rocketry,"searched ""model rocketry club New York NAR section launch Long Island""; only upstate NY sections found"
 new-york,z2,toy-collecting,"searched ""toy collectors show New York City vintage toy fair""; only the trade-only Toy Fair at the Javits Center"
-atlanta,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-atlanta,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 atlanta,final-1,kintsugi,"searched ""kintsugi workshop Atlanta""; only an online CourseHorse class, no in-person"
 atlanta,final-1,erhu,"searched ""erhu guzheng lessons Atlanta Chinese orchestra""; no Atlanta teacher found"
 atlanta,final-1,guzheng,"searched ""erhu guzheng lessons Atlanta Chinese orchestra""; no Atlanta teacher found"
@@ -143,8 +129,6 @@ atlanta,z2,stone-carving,"searched ""stone carving class Atlanta""; only other c
 atlanta,z2,sake-making,"searched ""sake brewing class or sake tasting Atlanta""; only a 2019 tasting seminar and NYC classes"
 sydney,beyond-radius,indoor-skydiving,"searched; only found at Penrith (~50 km), beyond the 30 km metro radius"
 sydney,beyond-radius,white-water-rafting,"searched; only the Penrith Whitewater Stadium (~50 km), beyond the 30 km metro radius"
-sydney,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-sydney,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 sydney,r1,lithography,"searched ""lithography printmaking workshop Sydney Printmakers Cell Block""; only 2017-18 Warringah/Sydney Printmakers posts and a City of Sydney course covering relief, drypoint and collagraph (no lithography)"
 sydney,r1,airsoft,"searched ""Sydney airsoft skirmish CQB indoor arena""; results were all overseas venues, no Sydney field or arena"
 sydney,r1,drone-flying,"searched ""MultiGP drone racing chapter Sydney NSW FPV club""; only a news item on Outer Heaven Drone Racing in ""Western Sydney"" with no venue or site confirmed"
@@ -164,8 +148,6 @@ sydney,w3,lithography,"searched ""lithography stone printmaking workshop Sydney"
 sydney,w3,tattooing,"searched ""tattoo artist course Sydney""; only studio guides and Melbourne cosmetic tattoo courses"
 sydney,w3,erhu,"searched ""erhu guzheng lessons Sydney""; only a former Sydney erhu teacher now in Singapore and a research fellow"
 sydney,w3,toy-collecting,"searched ""toy collectors fair Sydney action figure collectors""; Collector Con fairs are at Minto and Penrith, beyond the radius"
-paris,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-paris,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 paris,l1,hunting,"searched ""chasse au cerf Île-de-France fédération des chasseurs battue vènerie forêt Rambouillet""; only prefectural regulations and history, no bookable or joinable deer hunt found"
 paris,l1,fireworks-pyrotechnics,"searched ""stage artificier feu d'artifice formation amateur Île-de-France""; only professional artificier certification routes, no hobbyist course"
 paris,l1,blacksmithing,"searched ""cours de forge Paris atelier forgeron particuliers initiation""; only courses in Haute-Savoie, Corrèze, Alsace"
@@ -197,8 +179,6 @@ paris,w5,train-spotting,"searched ""photographie ferroviaire amateurs trains Par
 paris,w5,model-rocketry,"searched ""club aéromodélisme Île-de-France fusée miniature astromodélisme club""; no Île-de-France rocketry club found"
 paris,w5,toy-collecting,"searched ""bourse jouets anciens collectionneurs Paris salon jouets""; only a 2018 Toymania show, other bourses outside Paris"
 paris,z3,clay-shooting,"searched ""ball-trap fosse olympique tir aux plateaux Île-de-France initiation""; only federation PDFs, no Île-de-France club or initiation named"
-chicago,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-chicago,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 chicago,r1,clay-shooting,"searched ""Chicago skeet trap clay shooting range lessons Chicago Gun Club""; only a 2007 Time Out piece on SkeetChicago lessons shooting in Kenosha, WI, and a members-only sporting clays club in St. Charles (about 60 km out)"
 chicago,r1,surf-simulator,"searched ""Chicago indoor surfing flowrider wave simulator""; only Six Flags Great America Surf Rider (about 55 km out) and a proposed Montrose Beach simulator that could not be confirmed built"
 chicago,r1,dog-sledding,"searched ""Chicago snow sculpting competition indoor snow tubing dog sledding experience Chicago area""; only general winter guides, no dog sledding offering"
@@ -239,8 +219,6 @@ chicago,w4,water-skiing,"searched ""water skiing show club Chicago""; only histo
 chicago,w4,animation-2d,"searched ""2D animation class adults Chicago""; only youth camps and degree courses, no adult 2D class confirmed"
 chicago,w4,fishing-pond,"searched ""stocked fishing pond pay to fish Chicago""; only free Park District lagoons and suburban ponds, no paid fishing pond"
 chicago,z3,hot-air-ballooning,"searched ""hot air balloon ride Chicago area""; only a 2009 Navy Pier tethered balloon, Galena (3 h away) and Indiana; no confirmed current untethered operator in the metro"
-san-francisco,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-san-francisco,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 san-francisco,r1,indoor-skydiving,"searched ""iFLY San Francisco Bay indoor skydiving location""; the only wind tunnel is iFLY SF Bay in Union City (31310 Alvarado-Niles Rd), about 40 km from the Ferry Building, beyond the 30 km radius"
 san-francisco,r1,control-line-aeromodelling,"searched ""control line model airplane flying club San Francisco Bay Area""; only Wisconsin's Circle Masters club and old AMA District X contest reports, no Bay Area club page"
 san-francisco,r1,surf-simulator,"searched ""indoor surfing wave machine FlowRider Bay Area""; no FlowRider or wave machine found in the Bay Area, only Florida, Utah, Washington and Norway units"
@@ -264,8 +242,6 @@ san-francisco,w3,chinese-orchestra,"searched ""Chinese orchestra erhu lessons Sa
 san-francisco,w3,snorkeling,"searched ""snorkeling San Francisco Bay Area where to snorkel""; Bay is murky, only Monterey and Point Lobos suggested"
 san-francisco,w3,model-rocketry,"searched ""model rocketry club Bay Area rocket launch""; LUNAR launches at Moffett Field (about 55 km) with possible closure"
 dubai,beyond-radius,paragliding,"searched; tandem flights only at Al Faya desert in Sharjah emirate, beyond the 30 km metro radius"
-dubai,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-dubai,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 dubai,l1,intertidal-walking,"searched ""محمية رأس الخور الفلامينجو مشي سهول مد وجزر دبي جولة""; only flamingo viewing at Ras Al Khor, no mudflat walking tours"
 dubai,l1,hang-gliding,"searched ""دبي ركوب الأمواج الجوي طيران شراعي مظلي معلق الإمارات نادي""; only skydiving and parasailing, no hang gliding club"
 dubai,l1,butchery,"searched ""ورشة تقطيع اللحوم الجزارة صناعة النقانق دبي دورة طبخ""; only job ads and market reports"
@@ -331,8 +307,6 @@ shanghai,beyond-radius,sailing,"searched; only found at Dishui Lake (~55 km), be
 shanghai,beyond-radius,dinghy-sailing,"searched; only found at Dishui Lake (~55 km), beyond the 30 km metro radius"
 shanghai,beyond-radius,keelboat-yachting,"searched; only found at Dishui Lake (~55 km), beyond the 30 km metro radius"
 shanghai,beyond-radius,cable-wakeboarding,"searched; only found at Bihai Jinsha (Fengxian, ~45 km), beyond the 30 km metro radius"
-shanghai,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-shanghai,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 shanghai,l1,outdoor-skydiving,"searched ""上海 跳伞 体验 金山 报名 价格"" and ""上海 跳伞俱乐部 双人跳伞 基地 嘉兴 金山 预约""; only a Shanghai-store tourism listing for a skydiving club with no booking page"
 shanghai,l1,intertidal-walking,"searched ""上海 赶海 滩涂 体验 地址""; only a 2020 travelogue on Nanhui/Lingang mudflats and Changxing Island, both beyond 30 km"
 shanghai,l1,guzheng,"searched ""上海 古筝 培训 成人 报名 价格""; only generic evening-school pages, no guzheng class confirmed"
@@ -439,13 +413,10 @@ shanghai,w5,train-spotting,"searched ""上海 拍火车 铁路摄影 火车迷 �
 shanghai,w5,sake-making,"searched ""上海 酿酒 清酒 体验 工作坊 手工酿造""; only Japanese brewery experiences"
 shanghai,w5,ancient-ruins-excavation,"searched ""上海 公众考古 体验 考古发掘 体验课 福泉山 马桥""; only site background and a museum exhibition, no hands-on dig"
 shanghai,w5,water-skiing,"searched ""上海 滑水 尾波 水上摩托 滑水俱乐部 体验""; only overseas providers; Moon Lake and Lingang offer paddle sports, not water skiing"
-shanghai,w5,fireworks-pyrotechnics,"searched ""上海 烟花 DIY 手作 烟火 制作 体验 爱好者""; no workshops found; fireworks are banned inside the outer ring"
 shanghai,z3,hot-air-ballooning,"searched ""hot air balloon ride Shanghai""; only mislabeled Gold Coast listings"
 shanghai,z3,clay-shooting,"searched ""clay shooting range Shanghai""; only pistol/archery club, no clay venue"
 shanghai,z3,zip-lining,"searched ""zip line Shanghai adventure park""; no Shanghai zip line found"
 beijing,beyond-radius,paragliding,"searched; clubs fly only at sites ~1.5 h from the centre (e.g. Chaobaihe), beyond the 30 km metro radius"
-beijing,closeout,malay-dance,specific to Malay/Singapore culture; not searched here
-beijing,closeout,peranakan-beadwork,specific to Peranakan/Singapore culture; not searched here
 beijing,l1,watch-collecting,"searched ""北京 手表 收藏 俱乐部 表友会 报名""; only brand club pages and a 2013 meetup post, no current collectors club"
 beijing,l1,dog-sledding,"searched ""北京 狗拉雪橇 雪地 体验 价格 延庆 怀柔 报名""; only Iceland/Alaska/Hokkaido products, no Beijing operator"
 beijing,l1,outdoor-skydiving,"searched ""北京 跳伞 俱乐部 体验 价格 报名 平谷""; only Chengde/Chicheng Hebei bases and a Shidu Fangshan mention, no in-radius operator"
@@ -581,3 +552,60 @@ beijing,w4,butterfly-watching,"searched ""Beijing birdwatching butterfly insect 
 beijing,w4,sneaker-collecting,"searched ""北京 手办 潮玩 球鞋 收藏 市集 Beijing sneaker toy collectors market""; sneaker-specific results absent"
 beijing,z3,hang-gliding,"searched ""hang gliding Beijing paragliding club""; only paragliding clubs, the hang gliding club found was in Guyuan, Hebei"
 beijing,z3,allotment-gardening,"searched ""community garden allotment Beijing rent plot""; only academic papers, no operator"
+hong-kong,gapfill-2026-12,peranakan-beadwork,"searched ""娘惹珠繡 工作坊 香港 珠繡 鞋 班""; also searched ""峇峇娘惹 串珠 珠繡拖鞋 工作坊 香港 2025 2026 Peranakan beading Hong Kong""; only workshops in Singapore, Malaysia and London"
+tokyo,gapfill-2026-12,malay-dance,"searched ""マレー舞踊 東京 教室 ザピン ジョゲット マレーシア伝統舞踊"" and ""Malay dance Tokyo Malaysian association Japan zapin joget lesson workshop""; only past embassy school visits and performances, no class or open workshop"
+tokyo,gapfill-2026-12,peranakan-beadwork,"searched ""プラナカン ビーズ刺繍 教室 東京 ニョニャ ビーズサンダル ワークショップ"" and ""Peranakan Nyonya beading workshop Tokyo Japan""; only workshops in Singapore"
+london,gapfill-2026-12,malay-dance,"searched ""Malay dance London zapin joget class workshop Malaysian dance group UK""; also searched ""Malaysian student society London Malaysian Night traditional dance zapin Imperial UCL LSE KCL""; university Malaysian Nights feature dance and dikir barat, but no source names zapin or joget and no class was found"
+new-york,gapfill-2026-12,malay-dance,"searched ""Malaysian traditional dance zapin joget New York City performance workshop""; also searched ""Malaysian cultural night New York traditional Malay dance group troupe class NYC""; only a solo street zapin video in Times Square and general Malaysian festivals, no dance class, troupe or staged zapin/joget"
+new-york,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan beadwork workshop New York nyonya beading class""; also searched ""Nyonya beaded shoes kasut manek workshop NYC Museum of Chinese in America Singapore Peranakan event Manhattan""; only workshops in Singapore and Malaysia and general beading classes"
+new-york,gapfill-2026-12,fishing-pond,"searched ""pay to fish pond near New York City stocked private lake no license New Jersey Staten Island""; also searched ""commercial fishing preserve pay lake trout pond Long Island OR Westchester OR northern New Jersey fishing by the hour rod rental""; only a preserve in Monroe Township NJ (beyond 30 km, 2022 mention) and free public park lakes"
+atlanta,gapfill-2026-12,malay-dance,"searched ""Malaysian association of Georgia Atlanta Malay traditional dance"" and ""Malaysian Association of Georgia MAG events 2026 cultural dance joget Atlanta""; only a one-off Malay-influenced fusion dance at an undated Malaysia Fest in Duluth, no classes or current group"
+atlanta,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan Nyonya beading class Atlanta Georgia"" and ""kasut manek beaded slippers embroidery workshop Atlanta""; only general beading and bead-embroidery classes in Atlanta, Peranakan ones are in Singapore"
+sydney,gapfill-2026-12,bungee-jumping,"searched ""bungee jumping Sydney nearest NSW bungy"" and ""where can you bungy jump in Australia only Cairns, bungee Sydney reverse bungee slingshot ride""; no jump in Sydney or NSW, only AJ Hackett in Cairns (Queensland)"
+sydney,gapfill-2026-12,hunting,"searched ""deer hunting near Sydney NSW state forest public land closest DPI hunting licence"" and ""guided deer hunt near Sydney hunting club bowhunting deer Hawkesbury Wollondilly""; only licence rules, State forests about 1.5 hours away (Belanglo, current opening unclear) and an operator 3.5 hours away, nothing within 30 km"
+sydney,gapfill-2026-12,cable-skiing,"searched ""cable wakeboard waterski park Sydney Penrith cable park open 2026"" and ""waterski cable park Sydney Botany Bay Georges River Chipping Norton""; only Cables Wake Park in Penrith, about 50 km west of the centre and beyond the 30 km radius"
+sydney,gapfill-2026-12,sepak-takraw,"searched ""sepak takraw Sydney club training NSW"" and ""Takraw Australia association Sydney Lao Thai community sepak takraw players""; only Brisbane and Cairns groups, no Sydney club"
+sydney,gapfill-2026-12,malay-dance,"searched ""Malay dance group Sydney zapin joget classes"" and ""Malaysia Fest Sydney traditional Malay dance troupe performance workshop""; no classes, only past festival items (Malay dance at the 2018 festival, an online zapin and inang session in 2021)"
+sydney,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan beading workshop Sydney kasut manek nyonya beadwork"" and ""Peranakan association Australia NSW Sydney beaded slippers class""; only Singapore and Malaysia workshops"
+paris,gapfill-2026-12,outrigger-canoe,"searched ""va'a pirogue polynésienne club Paris Île-de-France Marne Seine initiation""; also ""outrigger canoe Paris club OC6 V6 va'a Île-de-France canoë-kayak base nautique Vaires Torcy Créteil Joinville pirogue hawaïenne""; only va'a clubs on the French coasts and ordinary canoe-kayak clubs near Paris"
+paris,gapfill-2026-12,sepak-takraw,"searched ""sepak takraw Paris club Île-de-France association entraînement""; also ""Filipino-French sepak takraw community Paris Évry takraw play""; only an undated Wikipedia list naming a Paris community and an Évry club, no venue, schedule or recent activity"
+paris,gapfill-2026-12,malay-dance,"searched ""danse malaise zapin joget Paris cours atelier association Malaisie danse traditionnelle""; also ""Malaysian students France Malam Malaysia Paris Malay traditional dance zapin performance workshop""; only embassy events (2017, December 2025) with visiting or student performers, no class or group"
+paris,gapfill-2026-12,peranakan-beadwork,"searched ""broderie de perles peranakan kasut manik atelier Paris""; also ""Nyonya Peranakan beading workshop Paris France beaded slippers class""; only workshops in Singapore and Malaysia"
+chicago,gapfill-2026-12,bungee-jumping,"searched ""bungee jumping near Chicago Illinois""; also searched ""Chicago bungee tower crane bungee jump Illinois suburbs reverse bungee slingshot SkyCoaster open 2026""; no jump site in the metro area, only a harness swing at Six Flags in Gurnee (about 60 km) and unverified listings in Wisconsin and Kentucky"
+chicago,gapfill-2026-12,cable-skiing,"searched ""cable wakeboard park near Chicago Illinois""; also searched ""cable water ski wake park Chicagoland Joliet OR Hammond Indiana OR Naperville two-tower cable system""; only The Quarry Cable Park in Crystal Lake (about 70 km, an hour by car, 2026 season ran) and West Rock in Rockford, both beyond the 30 km area"
+chicago,gapfill-2026-12,sepak-takraw,"searched ""sepak takraw Chicago Illinois club players""; also searched ""takraw Chicago Thai Lao temple kick volleyball tournament Illinois Elgin Burbank""; only groups in Des Moines, Minnesota, Seattle and California"
+chicago,gapfill-2026-12,malay-dance,"searched ""Malaysian dance zapin joget Chicago Malaysian community workshop performance""; also searched ""Chicago traditional Malay dance group Indonesian Malaysian consulate festival tari Melayu Chicago""; only an undated listing for a workshop by a visiting Malaysian troupe (Diplomats of Drum), page now 404, and no local group"
+chicago,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan beading workshop Chicago nyonya beadwork kasut manik""; also searched ""Straits Chinese beaded slippers embroidery class Chicago bead embroidery workshop Peranakan culture Illinois""; only workshops in Singapore and Malaysia and general embroidery classes"
+san-francisco,gapfill-2026-12,hunting,"searched ""deer hunting near San Francisco public land San Mateo County Marin County A Zone where to hunt"" and ""guided deer hunt private ranch Contra Costa County OR Alameda County OR San Mateo County California blacktail outfitter""; hunting is banned at Point Reyes and on Marin county park and water district land, and no outfitter could be confirmed within 30 km; nearest confirmed public deer hunt is the drawn archery hunt at Lake Sonoma, beyond Santa Rosa"
+san-francisco,gapfill-2026-12,cable-skiing,"searched ""cable wakeboard park San Francisco Bay Area cable water skiing"" and ""cable wake park near San Francisco 2026 open Velocity Island Woodland Wake Island Pleasant Grove""; nearest are Velocity Island in Woodland and Wake Island in Pleasant Grove near Sacramento, both well beyond 30 km, none in the Bay Area"
+san-francisco,gapfill-2026-12,sepak-takraw,"searched ""sepak takraw San Francisco Bay Area club play"" and ""sepak takraw Oakland OR Richmond OR Berkeley Lao Thai takraw court park pickup games East Bay""; only a 2023 article on US national team members living locally, no club, court or session named"
+san-francisco,gapfill-2026-12,malay-dance,"searched ""Malay dance class San Francisco zapin joget workshop"" and ""Malaysian Singaporean cultural association Northern California traditional Malay dance performance rehearsal joget Bay Area""; only Filipino and other dance classes, plus general Malaysian/Singaporean community groups"
+san-francisco,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan beadwork kasut manik workshop San Francisco"" and ""Nyonya beading beaded slippers class Bay Area California Peranakan embroidery Asian Art Museum""; only workshops in Singapore and Malaysia"
+dubai,gapfill-2026-12,gamelan,"searched ""gamelan ensemble Dubai workshop class Indonesian community UAE""; also ""gamelan Dubai KJRI Dubai Balinese music performance rehearsal Indonesian consulate""; only groups in other countries"
+dubai,gapfill-2026-12,sake-making,"searched ""sake making workshop Dubai brew your own sake class""; also ""Dubai sake tasting masterclass sake sommelier course WSET sake brewery UAE""; only restaurant sake pairings and 2013-2016 tasting events, no brewing"
+dubai,gapfill-2026-12,batik-painting,"searched ""batik painting workshop Dubai""; also ""batik class Dubai Indonesian batik canting wax fabric art studio Al Quoz Alserkal UAE""; only classes in Bali, Singapore, Malaysia and the UK"
+dubai,gapfill-2026-12,outrigger-canoe,"searched ""outrigger canoe club Dubai OC6 paddling""; also ""Dubai Outrigger Canoe Club va'a training join beginners Kite Beach Jumeirah 2025 2026""; a Dubai Outrigger Canoe Club appears in 2014 and 2018 pages and an undated listing, no sign it is still active"
+dubai,gapfill-2026-12,sepak-takraw,"searched ""sepak takraw Dubai UAE team tournament club""; also ""FESTA UAE sepaktakraw 2025 2026 Dubai Filipino league""; Filipino-run tournaments up to 2019 only, no current club or event"
+dubai,gapfill-2026-12,malay-dance,"searched ""Malay dance zapin joget Dubai Malaysian community class performance""; also ""Malaysian association UAE cultural dance troupe Dubai tarian Melayu persatuan Malaysia""; only past visiting performances, no class or local troupe"
+dubai,gapfill-2026-12,peranakan-beadwork,"searched ""Peranakan beadwork kasut manik beading workshop Dubai""; also ""Nyonya beading class UAE bead embroidery workshop Dubai Peranakan""; only workshops in Singapore and Malaysia"
+shanghai,gapfill-2026-12,cable-skiing,"searched ""上海 索道滑水 尾波 滑水 双板 碧海金沙 cable skiing"" and ""上海 水上滑水 索道 尾波公园 cable park Shanghai wakeboard 浦东 青浦 松江 2026""; only the Bihai Jinsha cable park in Fengxian (national cable waterski and wakeboard championships 2025 and 2026), beyond the 30 km radius"
+shanghai,gapfill-2026-12,tamil-language,"searched ""上海 泰米尔语 课程 学习 上海外国语大学 泰米尔语"" and ""Tamil lessons Shanghai Tamil Sangam Tamil school Shanghai class""; only online tutors and courses in other countries"
+shanghai,gapfill-2026-12,silat,"searched ""上海 班卡西拉 Pencak Silat 课程 东南亚武术 菲律宾魔杖 silat Shanghai class"" and ""上海 菲律宾武术 kali silat 训练馆 截拳道 席拉""; only a Filipino Pekiti Tirsia Kali group, no silat"
+shanghai,gapfill-2026-12,outrigger-canoe,"searched ""Shanghai outrigger canoe club OC6 paddling Dianshan Lake"" and ""上海 边架艇 夏威夷独木舟 outrigger 俱乐部 桨板 水上运动""; only kayak and paddleboard clubs, no outrigger"
+shanghai,gapfill-2026-12,sepak-takraw,"searched ""上海 藤球 俱乐部 训练 藤球队 学校"" and ""sepak takraw Shanghai club play team""; only events in other Chinese cities, no Shanghai club or team"
+shanghai,gapfill-2026-12,malay-dance,"searched ""上海 马来舞 课程 马来舞蹈 工作坊 zapin joget Shanghai"" and ""Malaysian association Shanghai Malay dance joget performance class students""; only a one-off Malaysian consulate event in Minhang (April 2026) with a joget performance and closing group joget, no class or workshop"
+shanghai,gapfill-2026-12,peranakan-beadwork,"searched ""上海 娘惹珠绣 工作坊 珠绣 体验 课程"" and ""Peranakan nyonya beadwork workshop Shanghai 峇峇娘惹 珠绣 手作 活动 上海""; only workshops in Singapore and other embroidery or jewellery classes in Shanghai"
+beijing,gapfill-2026-12,rodeo,"searched ""Beijing rodeo bull riding cowboy western riding ranch event"" and ""北京 牛仔竞技 rodeo 骑牛 西部马术 比赛 马场""; only 2011 coverage of a planned Rodeo China show at the Bird's Nest and 2014 PBR events in other Chinese cities, nothing current"
+beijing,gapfill-2026-12,batik-painting,"searched ""北京 蜡染 体验 手工坊 工作室"" and ""batik workshop Beijing wax-resist dyeing class 798 蜡染 工作坊 朝阳""; only a batik homestay in Bohai Town, Huairou (near Mutianyu, beyond the 30 km radius) and an embassy batik talk, no workshop in the city"
+beijing,gapfill-2026-12,outrigger-canoe,"searched ""Beijing outrigger canoe club OC6 paddling"" and ""北京 舷外支架独木舟 OR 边架艇 OR 夏威夷独木舟 俱乐部 体验""; only a dragon boat club and overseas listings, no outrigger"
+beijing,gapfill-2026-12,sepak-takraw,"searched ""北京 藤球 俱乐部 训练 藤球队 高校"" and ""sepak takraw Beijing club team university""; only a 2012 report of an intercollegiate competition with 18 teams from 11 Beijing colleges, nothing recent"
+beijing,gapfill-2026-12,malay-dance,"searched ""北京 马来舞 课程 马来舞蹈 工作坊 北京舞蹈学院 东南亚舞蹈"" and ""Malay dance Beijing Malaysian students cultural night joget zapin workshop""; only student gala performances and a 2023 plan to add zapin and joget, no class or workshop"
+beijing,gapfill-2026-12,peranakan-beadwork,"searched ""北京 娘惹珠绣 工作坊 珠绣鞋 体验 课程"" and ""Peranakan beading nyonya beadwork workshop Beijing China 峇峇娘惹 珠绣 展览 活动 北京""; only workshops in Singapore and Malaysia"
+beijing,gapfill-2026-12,silat,"searched in the December 2026 round; only a 2023 performance group of Malaysian students at Beijing Jiaotong University, nothing open to join"
+beijing,gapfill-2026-12,tamil-language,"searched in the December 2026 round; only a Beijing Foreign Studies University degree for enrolled students (2018 report), no public class"
+shanghai,gapfill-2026-12,gamelan,"searched in the December 2026 round; only a conservatory class for its own students (2018 article), no public class"
+hong-kong,gapfill-2026-12,malay-dance,"searched in the December 2026 round; only a one-off City University show to watch (March 2026), no class or group to join"
+chicago,gapfill-2026-12,silat,"searched in the December 2026 round; only a blended Filipino-Indonesian class whose listing has reviews from 2013, nothing current"
+sydney,gapfill-2026-12,cable-wakeboarding,"searched in an earlier round; only Cables Wake Park in Penrith, about 50 km west, beyond the 30 km metro radius"
+chicago,gapfill-2026-12,cable-wakeboarding,"searched in an earlier round; only The Quarry in Crystal Lake, about 70 km north-west, beyond the 30 km metro radius"
+san-francisco,gapfill-2026-12,cable-wakeboarding,"searched in an earlier round; only Velocity Island in Woodland, about 110 km north-east, beyond the 30 km metro radius"

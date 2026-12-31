@@ -77,7 +77,7 @@ for page in LISTS:
         continue
     text = d["parse"]["wikitext"]
     (OUT / f"{re.sub(r'\W+', '_', page)}.wikitext").write_text(text)
-    for m in re.finditer(r"^\*+\s*\[\[([^\]|#]+)", text, re.M):
+    for m in re.finditer(r"^\*+\s*\[\[([^\]|#]+)", text, re.MULTILINE):
         rows.append((m.group(1).strip(), f"list:{page}"))
     print("ok:", page, len(text))
 for cat in CATEGORIES:

@@ -113,3 +113,19 @@ Class-directory shortcut (no search budget): in Sydney, the community-college co
 and music activities at high confidence. Look for the equivalent in your city: community/adult-education
 colleges, council or park-district course catalogues, Skillshare/Eventbrite-style class directories, city
 tourism pages. Try several keyword searches on one directory instead of using WebSearch.
+
+## Judgement calls (apply the same way in every city)
+
+These came up when results from different cities were compared in December 2026.
+
+- **Something to join.** A student-only course, a performance to watch or a group with no sign of life in
+  recent years is not evidence. Record it as not found and say what turned up.
+- **Beyond 30 km.** A venue outside the radius does not make an activity available: record it as not found and
+  name the venue and distance (the cable parks near Atlanta, Chicago, San Francisco, Shanghai and Sydney).
+- **Spectator events.** A rodeo you can only watch is `partial`. A mechanical bull in a bar is not a rodeo.
+- **Bathhouses.** A communal hot-pool bathhouse counts as `yes` for `onsen`, whether Japanese or Korean in
+  style; say so in `how`.
+- **Pool-only snorkelling** is `partial`.
+- **Hawker crawling.** A guided multi-stop street-food walk is `yes`; say that it is not a hawker centre.
+- **Private language tutors** alone are `partial`; a class or community school makes it `yes`.
+- **National law** applies to every city in the country, so record the same `no` for each.

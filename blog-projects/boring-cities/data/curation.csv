@@ -86,3 +86,8 @@ shanghai,dinghy-sailing,drop,,,"only found at Dishui Lake (~55 km), beyond the 3
 shanghai,keelboat-yachting,drop,,,"only found at Dishui Lake (~55 km), beyond the 30 km metro radius; recorded in not_found"
 shanghai,cable-wakeboarding,drop,,,"only found at Bihai Jinsha (Fengxian, ~45 km), beyond the 30 km metro radius; recorded in not_found"
 beijing,paragliding,drop,,,"clubs fly at sites ~1.5 h away (Chaobaihe), beyond the 30 km metro radius; recorded in not_found"
+atlanta,snorkeling,set,doable,partial,"pool-only programme; same rule as London, New York and Paris"
+san-francisco,onsen,set,doable,yes,"communal bathhouse; same rule as Atlanta, Chicago, New York and Sydney"
+sydney,cable-wakeboarding,drop,,,"only Cables Wake Park in Penrith, about 50 km west, beyond the 30 km metro radius; recorded in not_found"
+chicago,cable-wakeboarding,drop,,,"only The Quarry in Crystal Lake, about 70 km north-west, beyond the 30 km metro radius; recorded in not_found"
+san-francisco,cable-wakeboarding,drop,,,"only Velocity Island in Woodland, about 110 km north-east, beyond the 30 km metro radius; recorded in not_found"
