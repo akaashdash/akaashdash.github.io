@@ -80,10 +80,15 @@ Other views: `gaps.py --waves` ranks cities by what is still unresolved, and `re
 - **`doable`.** `yes` = the real thing exists within the metro area (~30 km of the centre);
   `partial` = a limited/simulated/indoor/informal version; `no` = structurally unavailable there
   (terrain, climate, law, animals). Never `no` merely because nothing was found.
-- **Coverage is uneven, and that matters.** Singapore has all 299 activities researched; the other
-  cities have fewer because web-search budget ran out repeatedly. A missing row means "not
-  researched", never "no". Because the unresearched rows skew to niche items, cross-city comparisons
-  use only activities researched in every chosen city.
+- **Coverage is uneven, and that matters.** Every activity has been looked up in every city since the
+  December 2026 round (batch `gapfill-2026-12`), but not everything was found: Singapore has a row for
+  all 299, the others for 210 (Beijing) to 291 (London). The rest are in `not_found.csv`. A missing row
+  means "nothing found", never "no". Some are likely misses (watercolour classes in Shanghai, for
+  example), and a second search in the local language would be the place to start. Because the missing
+  rows skew to niche items, cross-city comparisons use only activities with a row in every chosen city.
+- **Same rule in every city.** When a type of venue is a judgement call, it is judged the same way
+  everywhere; the rules are at the end of `data/RESEARCH_BRIEF.md`, and corrections to older rows are in
+  `data/curation.csv`.
 - **Evidence.** Every `yes`/`partial` row has a `source_url`. `confidence` says how strong it is.
   `build.py` marks a row `verified` only if the link is alive, the page mentions the venue or
   the activity, and confidence is not `low`. The flag is in `data.json` (`verified`); the page
@@ -104,3 +109,5 @@ Other views: `gaps.py --waves` ranks cities by what is still unresolved, and `re
 - **Layout history.** Research used to be stored as one CSV per round per city (about 230 files);
   they were merged into `research.csv` and `not_found.csv`, keeping each row's round in `batch`. The
   Wikipedia page dumps the list was seeded from are not stored; `fetch_wikipedia_seed.py` rebuilds them.
+  The project started in October 2026 as a separate local repo, which has been retired; this folder is
+  the only copy. The per-round files are in this repo's history, at commit f4a995f.

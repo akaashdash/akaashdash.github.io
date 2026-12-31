@@ -12,12 +12,8 @@ import json
 import sys
 from collections import Counter
 
-from common import DATA, SITE, city_rows, cities, km, table
+from common import COLUMNS, DATA, SITE, cities, city_rows, km, table
 
-COLUMNS = (
-    "id activity category subcategory seed_source doable how venue area lat lon "
-    "distance_tier cost_tier beginner_friendly equipment source_url confidence"
-).split()
 UNIVERSE_COLS = ["id", "activity", "category", "subcategory", "seed_source"]
 CATEGORIES = [
     "Sports & Fitness",

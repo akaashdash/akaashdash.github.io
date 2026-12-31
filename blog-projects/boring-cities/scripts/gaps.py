@@ -44,7 +44,7 @@ def main():
     city = city_arg()
     done = set(ids.get(city["id"], set()))
     if "--all" not in sys.argv:
-        done |= set(json.load(open(DATA / "osm_tags.json")))
+        done |= set(json.loads((DATA / "osm_tags.json").read_text()))
     gaps = [u for u in universe if u["id"] not in done]
     if "--priority" in sys.argv:
         researched = {}

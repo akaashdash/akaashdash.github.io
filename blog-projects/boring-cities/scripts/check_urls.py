@@ -63,9 +63,9 @@ def fetch(url):
         url,
     ]
     try:
-        out = subprocess.run(cmd, capture_output=True, timeout=40).stdout.decode(
-            "utf-8", "ignore"
-        )
+        out = subprocess.run(
+            cmd, check=False, capture_output=True, timeout=40
+        ).stdout.decode("utf-8", "ignore")
     except subprocess.TimeoutExpired:
         return "000", ""
     body, _, code = out.rpartition("\n")
@@ -74,7 +74,9 @@ def fetch(url):
 
 
 def page_match(venue, activity, body):
-    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", body, flags=re.S | re.I)
+    text = re.sub(
+        r"<(script|style)[^>]*>.*?</\1>", " ", body, flags=re.DOTALL | re.IGNORECASE
+    )
     text = html.unescape(re.sub(r"<[^>]+>", " ", text)).lower()
     letters = re.findall(r"[^\W\d_]", text)
     if len(letters) < 200:
